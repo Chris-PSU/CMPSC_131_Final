@@ -1,0 +1,23 @@
+FinTrack Financial Report
+
+===== Category Summary =====
+Category                 Total      Budget        Used Status
+Dining            $     -82.10         N/A         N/A   
+Entertainment     $    -180.98         N/A         N/A   
+Groceries         $    -604.47     $500.00       36.9%   Within budget
+Income            $    8400.00         N/A         N/A   
+Rent              $   -3800.00         N/A         N/A   
+Shopping          $       0.00         N/A         N/A   
+Transport         $    -180.00         N/A         N/A   
+Utilities         $    -259.55         N/A         N/A   
+
+===== Monthly Spending Matrix =====
+Category                  Jan        Feb        Mar        Apr        May        Jun        Jul        Aug        Sep        Oct        Nov        Dec
+Dining                 -18.75     -22.40     -19.10     -21.85       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Entertainment          -24.00     -90.99     -15.99     -50.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Groceries             -158.57    -171.38    -184.50    -181.35       0.00       0.00       0.00       0.00       0.00       0.00       0.00      91.33
+Income                2100.00    2100.00    2100.00    2100.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Rent                  -950.00    -950.00    -950.00    -950.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Shopping                 0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Transport              -45.00     -45.00     -45.00     -45.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
+Utilities              -64.20     -58.10     -70.85     -66.40       0.00       0.00       0.00       0.00       0.00       0.00       0.00       0.00
